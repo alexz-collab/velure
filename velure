@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELURÉ - Velas Aromáticas</title>
+    <style>
+        :root {
+            --primary-bg: #F4F0E6; /* Tono crema del fondo del logo */
+            --header-bg: #D4CDB3; /* Tono más oscuro para el encabezado */
+            --text-dark: #2C3525; /* Verde olivo oscuro de las letras */
+            --accent-gold: #B89C65; /* Tono dorado/mostaza */
+            --white: #FFFFFF;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-dark);
+        }
+
+        /* Encabezado */
+        header {
+            background-color: var(--header-bg);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 4px solid var(--accent-gold);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 5px;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            margin-top: 5px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: var(--text-dark);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            gap: 30px;
+        }
+
+        /* Barra Lateral (Izquierda) */
+        .sidebar {
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .btn {
+            background-color: var(--text-dark);
+            color: var(--white);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-gold);
+        }
+
+        /* Área de Productos (Derecha) */
+        .main-content {
+            flex: 1;
+        }
+
+        .main-content h2 {
+            margin-top: 0;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background-color: var(--white);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+            background-color: #eee; /* Placeholder gris si no carga la imagen */
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin: 15px 0 5px;
+        }
+
+        .product-price {
+            color: var(--accent-gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background-color: var(--header-bg);
+            font-size: 0.9rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">VELURÉ</h1>
+        <div class="subtitle">VELA AROMÁTICA</div>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Colecciones</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Barra Lateral -->
+        <aside class="sidebar">
+            <div class="card">
+                <h3>¡Lo más comprado!</h3>
+                <!-- Reemplaza "watermarked_img_1587108945268695115.png" con el nombre real de tu imagen -->
+                <img src="watermarked_img_1587108945268695115.png" alt="Vela Relajación" style="width:100%; border-radius:4px;">
+                <div class="product-title">Kit Momentos que Inspiran</div>
+                <div class="product-price">$450.00 MXN</div>
+                <button class="btn">AGREGAR AL CARRITO</button>
+            </div>
+
+            <div class="card">
+                <h3>¿Necesitas ayuda?</h3>
+                <p style="font-size: 0.9rem; color: #666;">¿Tienes alguna duda sobre qué aroma elegir para tu espacio? Contáctanos y te asesoramos para encontrar tu vela ideal.</p>
+                <a href="#" style="color: var(--accent-gold); font-weight: bold; text-decoration: none; font-size: 0.9rem;">Ir a Soporte</a>
+            </div>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="main-content">
+            <h2>Colección Permanente</h2>
+            <p style="margin-top: -10px; margin-bottom: 20px; color: #666;">Aromas que relajan, momentos que inspiran. Descubre nuestra línea clásica.</p>
+            
+            <div class="products-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <img src="watermarked_img_1587108945268695115.png" alt="Relajación profunda">
+                    <div class="product-title">Relajación Profunda</div>
+                    <div class="product-price">$250.00 MXN</div>
+                    <button class="btn">COMPRAR</button>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <img src="watermarked_img_1587108945268695115.png" alt="Ambiente acogedor">
+                    <div class="product-title">Ambiente Acogedor</div>
+                    <div class="product-price">$250.00 MXN</div>
+                    <button class="btn">COMPRAR</button>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card">
+                    <img src="watermarked_img_1587108945268695115.png" alt="Sensación de paz">
+                    <div class="product-title">Sensación de Paz</div>
+                    <div class="product-price">$250.00 MXN</div>
+                    <button class="btn">COMPRAR</button>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-card">
+                    <img src="watermarked_img_1587108945268695115.png" alt="Aroma duradero">
+                    <div class="product-title">Aroma Duradero</div>
+                    <div class="product-price">$250.00 MXN</div>
+                    <button class="btn">COMPRAR</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 VELURÉ. Todos los derechos reservados. | Reynosa, Tamaulipas</p>
+    </footer>
+
+</body>
+</html>
